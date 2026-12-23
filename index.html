@@ -1,0 +1,237 @@
+
+<html>
+<head>
+<title>User Registration Form</title>
+
+<style>
+*{ 
+box-sizing:border-box;
+}
+body {
+    font-family: Arial;
+    background-color: #e8eaf6;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    max-width: 750px;
+    background-color: white;
+    border: 2px solid #5c6bc0;
+    border-collapse: collapse;
+    margin: auto;
+}
+td, th {
+    padding: 12px;
+    border: 1px solid #d1d5e5;
+}
+
+h1 {
+    color: #3949ab;
+}
+
+h4 {
+    color: #7986cb;
+    letter-spacing: 2px;
+}
+
+th {
+    background-color: #5c6bc0;
+    color: white;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+select, textarea {
+    padding: 9px;
+    width: 90%;
+    border: 1px solid #b0b7d1;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #3949ab;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+input[type="reset"] {
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer {
+    color: #3949ab;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<form action="#" method="post">
+
+<table>
+
+<tr>
+<td colspan="2" align="center">
+<h1>CREATE YOUR ACCOUNT</h1>
+<h4>USER REGISTRATION PORTAL</h4>
+</td>
+</tr>
+
+<tr>
+<th colspan="2">1. Personal Details</th>
+</tr>
+
+<tr>
+<td>Full Name :</td>
+<td><input type="text" name="name" placeholder="Enter Full Name" required></td>
+</tr>
+
+<tr>
+<td>Father's Name :</td>
+<td><input type="text" name="father" placeholder="Enter Father's Name"></td>
+</tr>
+
+<tr>
+<td>Date of Birth :</td>
+<td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+<td>Gender :</td>
+<td>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</td>
+</tr>
+
+<tr>
+<td>Nationality :</td>
+<td>
+<select name="nationality">
+<option>Select Nationality</option>
+<option>Indian</option>
+<option>Other</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Upload ID Proof :</td>
+<td><input type="file" name="idproof" accept=".jpg,.jpeg,.png,.pdf"></td>
+</tr>
+
+<tr>
+<th colspan="2">2. Contact Information</th>
+</tr>
+
+<tr>
+<td>Email :</td>
+<td><input type="email" name="email" placeholder="Enter Email" required></td>
+</tr>
+
+<tr>
+<td>Phone Number :</td>
+<td><input type="tel" name="phone"
+placeholder="Enter Phone Number"
+pattern="[0-9]{10}"
+maxlength="10"
+required></td>
+</tr>
+
+<tr>
+<td>Address :</td>
+<td><textarea name="address" rows="3" placeholder="Enter Address"></textarea></td>
+</tr>
+
+<tr>
+<td>City :</td>
+<td><input type="text" name="city" placeholder="Enter City"></td>
+</tr>
+
+<tr>
+<td>State :</td>
+<td>
+<select name="state">
+<option value=" ">Select State</option>
+<option value=" ">Andhra Pradesh</option>
+<option value=" ">Telangana</option>
+<option value=" ">Tamil Nadu</option>
+<option value=" ">Karnataka</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>PIN Code :</td>
+<td><input type="text" name="pin"
+placeholder="Enter PIN Code"
+inputmode="numeric"
+pattern="[0-9]{6}"
+maxlength="6"
+required></td>
+</tr>
+
+<tr>
+<th colspan="2">3. Account Information</th>
+</tr>
+
+<tr>
+<td>Username :</td>
+<td><input type="text" name="username" placeholder="Create Username" required></td>
+</tr>
+
+<tr>
+<td>Password :</td>
+<td><input type="password" name="password" placeholder="Create Password" required></td>
+</tr>
+
+<tr>
+<td>Confirm Password :</td>
+<td><input type="password" name="confirm" placeholder="Confirm Password" required></td>
+</tr>
+
+<tr>
+<td>Account Type :</td>
+<td>
+<input type="radio" name="account" value="Personal"> Personal
+<input type="radio" name="account" value="Professional"> Professional
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="checkbox" name="terms" required>
+I accept the Terms and Conditions.
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="REGISTER">
+<input type="reset" value="CLEAR">
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center" class="footer">
+Already Registered? Login Here
+</td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
